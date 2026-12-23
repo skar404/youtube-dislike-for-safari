@@ -61,7 +61,7 @@ This grant does not cover inherited or other third-party material. Read the
 ## Release status
 
 The app is published on the App Store as
-[Zorro: Video Dislike Counts](https://apps.apple.com/app/id6829810650).
+[Zorro](https://apps.apple.com/app/id6829810650).
 Public CI checks source and unsigned builds. Signed tags trigger the release
 pipeline after source verification; signing and Apple uploads require the
 configured certificates and profiles. App Review submission is not automated.
@@ -71,7 +71,7 @@ inherited code.
 
 ## Installation
 
-Install **Zorro: Video Dislike Counts** from the [App Store](https://apps.apple.com/app/id6829810650).
+Install **Zorro** from the [App Store](https://apps.apple.com/app/id6829810650).
 To build from source, open `Zorro.xcodeproj` in Xcode. Shared schemes are
 `Zorro macOS` and `Zorro iOS`. Both extension targets package
 exactly the same files from `Zorro Extension/Resources`.

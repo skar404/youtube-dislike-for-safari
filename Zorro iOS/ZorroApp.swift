@@ -12,8 +12,8 @@ private struct SetupView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 HStack(spacing: 12) {
-                    Image(systemName: "hand.thumbsdown.fill").font(.title2).foregroundStyle(Color.accentColor)
-                        .frame(width: 52, height: 52).background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 16))
+                    Image(systemName: "hand.thumbsdown.fill").font(.title2).foregroundStyle(.red)
+                        .frame(width: 52, height: 52).background(Color.red.opacity(0.09), in: RoundedRectangle(cornerRadius: 16))
                     Text("Zorro").font(.title2.bold())
                 }
                 Text(text("Дизлайки снова видны", "See dislikes again"))
@@ -27,18 +27,18 @@ private struct SetupView: View {
                     DisclosureGroup(text("Как включить", "Set up Safari")) {
                         VStack(alignment: .leading, spacing: 12) {
                             Text(text("1. Настройки → Приложения → Safari → Расширения. На iOS 16–17: Настройки → Safari.", "1. Settings → Apps → Safari → Extensions. On iOS 16–17: Settings → Safari."))
-                            Text(text("2. Включите Zorro и разрешите доступ к сайтам, которые покажет Safari.", "2. Enable Zorro and allow access to the websites Safari lists."))
+                            Text(text("2. Включите Zorro и разрешите доступ к сайту с видео и API RYD.", "2. Enable Zorro and allow video site and RYD API access."))
                             Text(text("3. Откройте видео в Safari.", "3. Open a video in Safari."))
                         }.font(.subheadline).foregroundStyle(.secondary).padding(.top, 12)
                     }
                 }.padding(22).background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 24))
-                Text(text("≈ — оценка независимого открытого сервиса, не официальные данные.", "≈ is an estimate from an independent open service, not an official count."))
+                Text(text("≈ — оценка по данным RYD.", "≈ is an estimate from RYD."))
                     .font(.footnote).foregroundStyle(.secondary)
                 DisclosureGroup(text("Голоса и приватность", "Votes & privacy")) {
                     VStack(alignment: .leading, spacing: 12) {
                         Text(text("Отправка новых голосов включена. Выключатель — в настройках расширения Safari. Через «Поделиться» голоса не отправляются.", "New vote submission is on. Change it in the Safari extension settings. Sharing a link never submits a vote."))
-                        Text(text("Для статистики отправляется ID видео. Для голосования — также случайный ID установки, голос и данные проверки. Без cookies и referrer. Сервис видит IP-адрес.", "Statistics share the video ID. Voting also shares a random installation ID, vote and challenge data. No cookies or referrer. The service sees your IP address."))
-                        Link(text("Источник данных ↗", "Data source ↗"), destination: URL(string: "https://returnyoutubedislike.com/")!)
+                        Text(text("Для статистики отправляется ID видео. Для голосования — также случайный ID установки, голос и данные проверки. Без cookies и referrer. RYD видит IP-адрес.", "Statistics share the video ID. Voting also shares a random installation ID, vote and challenge data. No cookies or referrer. RYD sees your IP address."))
+                        Link(text("О сервисе RYD ↗", "About RYD ↗"), destination: URL(string: "https://returnyoutubedislike.com/")!)
                     }.font(.footnote).foregroundStyle(.secondary).padding(.top, 12)
                 }.font(.subheadline)
                 VStack(alignment: .leading, spacing: 14) {
@@ -55,12 +55,14 @@ private struct SetupView: View {
                     HStack {
                         Text(appVersion)
                         if let identity = BuildIdentity(info: Bundle.main.infoDictionary ?? [:]) {
-                            Link(identity.label, destination: identity.url)
+                            Text(identity.label)
                         }
+                        Spacer()
+                        Link("malina.page/zorro ↗", destination: BuildIdentity.website)
                     }.font(.footnote).foregroundStyle(.secondary).padding(.horizontal, 4)
                 }
             }.padding(24).frame(maxWidth: 580).frame(maxWidth: .infinity)
-        }.background(Color(uiColor: .systemGroupedBackground)).tint(.accentColor)
+        }.background(Color(uiColor: .systemGroupedBackground)).tint(.red)
     }
     private var appVersion: String {
         let info = Bundle.main.infoDictionary ?? [:]
@@ -78,7 +80,7 @@ private struct SetupView: View {
     }
     private func feature(_ icon: String, _ title: String, _ subtitle: String) -> some View {
         HStack(alignment: .top, spacing: 14) {
-            Image(systemName: icon).font(.title2).foregroundStyle(Color.accentColor).frame(width: 28)
+            Image(systemName: icon).font(.title2).foregroundStyle(.red).frame(width: 28)
             VStack(alignment: .leading, spacing: 8) {
                 Text(title).font(.headline)
                 Text(subtitle).font(.subheadline).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)

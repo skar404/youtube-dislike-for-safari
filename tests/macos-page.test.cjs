@@ -16,6 +16,9 @@ test('macOS setup displays version and settings status without video lookup', t 
   const mail = new URL(d.querySelector('#feedback').href);
   assert.equal(mail.pathname, 'denis@malina.page');
   assert.match(mail.searchParams.get('body'), /1\.2\.0 \(2\)/);
+  dom.window.receiveNative({ type: 'ci', label: 'CI · aaaaaaa' });
+  assert.equal(d.querySelector('#ci').textContent, 'CI · aaaaaaa');
+  assert.equal(d.querySelector('a.site').href, 'https://malina.page/zorro/');
   dom.window.receiveNative({ type: 'extension', enabled: true });
   assert.match(d.querySelector('#extension-status').textContent, /is on/);
   d.querySelector('#preferences').click();

@@ -25,7 +25,7 @@ final class ViewController: NSViewController, WKNavigationDelegate, WKScriptMess
         deliver(["type": "app", "version": info["CFBundleShortVersionString"] as? String ?? "—",
                  "build": info["CFBundleVersion"] as? String ?? "—"])
         if let identity = BuildIdentity(info: info) {
-            deliver(["type": "ci", "label": identity.label, "url": identity.url.absoluteString])
+            deliver(["type": "ci", "label": identity.label])
         }
         SFSafariExtensionManager.getStateOfSafariExtension(withIdentifier: extensionBundleIdentifier) { [weak self] state, error in
             DispatchQueue.main.async {
@@ -39,7 +39,7 @@ final class ViewController: NSViewController, WKNavigationDelegate, WKScriptMess
         guard let url = navigationAction.request.url else { decisionHandler(.cancel); return }
         if url.isFileURL { decisionHandler(.allow); return }
         if navigationAction.navigationType == .linkActivated,
-           (url.scheme == "mailto" || (url.scheme == "https" && (url.host == "returnyoutubedislike.com" || url == BuildIdentity(info: Bundle.main.infoDictionary ?? [:])?.url))) {
+           (url.scheme == "mailto" || (url.scheme == "https" && (url.host == "returnyoutubedislike.com" || url == BuildIdentity.website))) {
             NSWorkspace.shared.open(url)
         }
         decisionHandler(.cancel)

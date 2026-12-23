@@ -1,11 +1,11 @@
-// Estimates in the video page's own button. No page-to-extension message bridge.
+// RYD estimates in the page's own button. No page-to-extension message bridge.
 (() => {
   'use strict';
   const isMobileLayout = () => location.hostname === 'm.youtube.com' ||
     !!document.querySelector('ytm-app, ytm-watch');
   const russian = (document.documentElement.lang || navigator.language).startsWith('ru');
-  const estimateText = russian ? 'Приблизительное число дизлайков, оценка независимого сервиса' :
-    'Estimated dislike count from an independent service';
+  const estimateText = russian ? 'Приблизительное число дизлайков по данным RYD' :
+    'Estimated dislike count from RYD';
   const exact = new Intl.NumberFormat(russian ? 'ru' : 'en');
   const compact = new Intl.NumberFormat(russian ? 'ru' : 'en', { notation: 'compact', maximumFractionDigits: 1 });
   let videoId, generation = 0, stats = null, estimateLabel = null, navigating = false;

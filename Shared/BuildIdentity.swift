@@ -1,8 +1,8 @@
 import Foundation
 
 struct BuildIdentity {
+    static let website = URL(string: "https://malina.page/zorro/")!
     let commit: String
-    let url: URL
 
     init?(info: [String: Any]) {
         guard let repository = info["CIRepository"] as? String,
@@ -16,10 +16,8 @@ struct BuildIdentity {
               let run = info["CIRun"] as? String,
               run.range(of: "^[1-9][0-9]*$", options: .regularExpression) != nil,
               let attempt = info["CIAttempt"] as? String,
-              attempt.range(of: "^[1-9][0-9]*$", options: .regularExpression) != nil,
-              let url = URL(string: "https://github.com/\(repository)/actions/runs/\(run)/attempts/\(attempt)") else { return nil }
+              attempt.range(of: "^[1-9][0-9]*$", options: .regularExpression) != nil else { return nil }
         self.commit = commit
-        self.url = url
     }
     var label: String { "CI · \(commit.prefix(7))" }
 }
