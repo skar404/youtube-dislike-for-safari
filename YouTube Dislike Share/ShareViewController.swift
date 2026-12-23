@@ -149,7 +149,7 @@ private struct ShareResultView: View {
 
                 }.padding(24).frame(maxWidth: 560, alignment: .leading).frame(maxWidth: .infinity)
             }
-            .navigationTitle("YouTube Dislike")
+            .navigationTitle("Zorro")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

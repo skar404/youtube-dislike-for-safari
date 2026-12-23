@@ -64,8 +64,8 @@
   const version = browser.runtime.getManifest().version;
   document.getElementById('version').textContent = `v${version}`;
   document.getElementById('feedback').href = 'mailto:denis@malina.page?subject=' +
-    encodeURIComponent('YouTube Dislike — ' + text.feedback) + '&body=' +
-    encodeURIComponent(`\n\nYouTube Dislike v${version} · Safari extension`);
+    encodeURIComponent('Zorro — ' + text.feedback) + '&body=' +
+    encodeURIComponent(`\n\nZorro v${version} · Safari extension`);
   const toggle = document.getElementById('enabled');
   const status = document.getElementById('status');
   const failure = document.getElementById('failure');

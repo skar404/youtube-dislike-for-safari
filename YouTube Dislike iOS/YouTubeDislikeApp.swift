@@ -14,20 +14,20 @@ private struct SetupView: View {
                 HStack(spacing: 12) {
                     Image(systemName: "hand.thumbsdown.fill").font(.title2).foregroundStyle(.red)
                         .frame(width: 52, height: 52).background(Color.red.opacity(0.09), in: RoundedRectangle(cornerRadius: 16))
-                    Text("YouTube Dislike").font(.title2.bold())
+                    Text("Zorro").font(.title2.bold())
                 }
                 Text(text("Дизлайки снова видны", "See dislikes again"))
                     .font(.largeTitle.bold())
                 VStack(alignment: .leading, spacing: 22) {
                     feature("square.and.arrow.up", text("Поделиться видео", "Share a video"),
-                            text("В YouTube или Safari: Поделиться → Ещё → YouTube Dislike.", "In YouTube or Safari: Share → More → YouTube Dislike."))
+                            text("В YouTube или Safari: Поделиться → Ещё → Zorro.", "In YouTube or Safari: Share → More → Zorro."))
                     Divider()
                     feature("safari", text("Прямо в Safari", "Right in Safari"),
                             text("Включите расширение — оценка появится в кнопке дизлайка.", "Enable the extension to see the estimate in the dislike button."))
                     DisclosureGroup(text("Как включить", "Set up Safari")) {
                         VStack(alignment: .leading, spacing: 12) {
                             Text(text("1. Настройки → Приложения → Safari → Расширения. На iOS 16–17: Настройки → Safari.", "1. Settings → Apps → Safari → Extensions. On iOS 16–17: Settings → Safari."))
-                            Text(text("2. Включите YouTube Dislike и разрешите доступ к YouTube и API RYD.", "2. Enable YouTube Dislike and allow YouTube and RYD API access."))
+                            Text(text("2. Включите Zorro и разрешите доступ к YouTube и API RYD.", "2. Enable Zorro and allow YouTube and RYD API access."))
                             Text(text("3. Откройте видео в Safari.", "3. Open a video in Safari."))
                         }.font(.subheadline).foregroundStyle(.secondary).padding(.top, 12)
                     }
@@ -71,8 +71,8 @@ private struct SetupView: View {
         url.scheme = "mailto"
         url.path = "denis@malina.page"
         url.queryItems = [
-            URLQueryItem(name: "subject", value: "YouTube Dislike — " + text("Отзыв", "Feedback")),
-            URLQueryItem(name: "body", value: "\n\nYouTube Dislike \(appVersion) · iOS/iPadOS")
+            URLQueryItem(name: "subject", value: "Zorro — " + text("Отзыв", "Feedback")),
+            URLQueryItem(name: "body", value: "\n\nZorro \(appVersion) · iOS/iPadOS")
         ]
         return url.url
     }

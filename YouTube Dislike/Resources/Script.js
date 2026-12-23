@@ -20,8 +20,8 @@ for (const node of document.querySelectorAll('[data-i18n]')) node.textContent = 
 function setFeedback(version) {
   document.getElementById('version').textContent = version;
   document.getElementById('feedback').href = 'mailto:denis@malina.page?subject=' +
-    encodeURIComponent('YouTube Dislike — ' + copy.feedback) + '&body=' +
-    encodeURIComponent('\n\nYouTube Dislike ' + version + ' · macOS');
+    encodeURIComponent('Zorro — ' + copy.feedback) + '&body=' +
+    encodeURIComponent('\n\nZorro ' + version + ' · macOS');
 }
 setFeedback('');
 window.receiveNative = payload => {

@@ -586,7 +586,7 @@
 				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -619,7 +619,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -764,7 +764,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -795,7 +795,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -829,7 +829,7 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
@@ -866,7 +866,7 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
@@ -900,7 +900,7 @@
 				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -932,7 +932,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "YouTube Dislike Share/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 2026.11.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike.ios-share";
@@ -956,7 +956,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -985,7 +985,7 @@
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "YouTube Dislike Share/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "YouTube Dislike";
+				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 2026.11.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike.ios-share";

@@ -1,6 +1,6 @@
 //
 //  AppDelegate.swift
-//  YouTube Dislike
+//  Zorro
 //
 //  Created by Nima on 18/12/21.
 //

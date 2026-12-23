@@ -1,6 +1,6 @@
 # Privacy
 
-YouTube Dislike uses Return YouTube Dislike (RYD), an independent third-party
+Zorro uses Return YouTube Dislike (RYD), an independent third-party
 service, to retrieve estimated dislike counts and optionally submit votes.
 
 ## Data sent
