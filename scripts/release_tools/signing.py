@@ -157,9 +157,9 @@ class Signing:
         # Separate secrets avoid exceeding GitHub's per-secret size limit when
         # the provisioning profiles are encoded together.
         profile_secrets = {
-            'YouTube Dislike iOS': 'IOS_PROFILE_APP_BASE64',
-            'YouTube Dislike iOS Extension': 'IOS_PROFILE_SAFARI_BASE64',
-            'YouTube Dislike Share': 'IOS_PROFILE_SHARE_BASE64',
+            'Zorro iOS': 'IOS_PROFILE_APP_BASE64',
+            'Zorro iOS Extension': 'IOS_PROFILE_SAFARI_BASE64',
+            'Zorro Share': 'IOS_PROFILE_SHARE_BASE64',
         }
         release.require(set(targets) == set(profile_secrets), 'Profile mapping must cover exactly the iOS targets')
         data = {name: required(secret) for name, secret in profile_secrets.items()}

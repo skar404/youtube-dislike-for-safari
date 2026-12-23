@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "4C724C3C4777F789E0C2C45F"
-               BuildableName = "YouTube Dislike iOS.app"
-               BlueprintName = "YouTube Dislike iOS"
-               ReferencedContainer = "container:YouTube Dislike.xcodeproj">
+               BuildableName = "Zorro iOS.app"
+               BlueprintName = "Zorro iOS"
+               ReferencedContainer = "container:Zorro.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -31,9 +31,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4C724C3C4777F789E0C2C45F"
-            BuildableName = "YouTube Dislike iOS.app"
-            BlueprintName = "YouTube Dislike iOS"
-            ReferencedContainer = "container:YouTube Dislike.xcodeproj">
+            BuildableName = "Zorro iOS.app"
+            BlueprintName = "Zorro iOS"
+            ReferencedContainer = "container:Zorro.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -54,9 +54,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4C724C3C4777F789E0C2C45F"
-            BuildableName = "YouTube Dislike iOS.app"
-            BlueprintName = "YouTube Dislike iOS"
-            ReferencedContainer = "container:YouTube Dislike.xcodeproj">
+            BuildableName = "Zorro iOS.app"
+            BlueprintName = "Zorro iOS"
+            ReferencedContainer = "container:Zorro.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -71,9 +71,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4C724C3C4777F789E0C2C45F"
-            BuildableName = "YouTube Dislike iOS.app"
-            BlueprintName = "YouTube Dislike iOS"
-            ReferencedContainer = "container:YouTube Dislike.xcodeproj">
+            BuildableName = "Zorro iOS.app"
+            BlueprintName = "Zorro iOS"
+            ReferencedContainer = "container:Zorro.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

@@ -34,7 +34,7 @@ def validate_bundles(app,version,build,identity):
 
 
 def project_spec(source):
-    path=source/'YouTube Dislike.xcodeproj/project.pbxproj'
+    path=source/'Zorro.xcodeproj/project.pbxproj'
     project=plistlib.loads(quiet('plutil','-convert','xml1','-o','-',path))
     targets={}
     for obj in project['objects'].values():
@@ -89,11 +89,11 @@ def build_release(output,commit):
             for target in spec['targets'].values():
                 for settings in target['_configs']:
                     settings.update(target['settings']['base']); settings.update(identity)
-            (source/'YouTube Dislike.xcodeproj/project.pbxproj').write_bytes(plistlib.dumps(project))
+            (source/'Zorro.xcodeproj/project.pbxproj').write_bytes(plistlib.dumps(project))
             archives={}; records={}
             for platform in ['macOS','iOS']:
                 archive=work/(platform+'.xcarchive'); archives[platform]=archive
-                quiet('xcodebuild','-quiet','-project',source/'YouTube Dislike.xcodeproj','-scheme','YouTube Dislike '+platform,
+                quiet('xcodebuild','-quiet','-project',source/'Zorro.xcodeproj','-scheme','Zorro '+platform,
                       '-configuration','Release','-destination','generic/platform='+platform,'-derivedDataPath',work/('derived-'+platform),
                       '-archivePath',archive,'archive')
                 apps=list((archive/'Products/Applications').glob('*.app'))
@@ -105,11 +105,11 @@ def build_release(output,commit):
             mac_record=mac.export_notarize(archives['macOS'],work,version,build,identity)
             ipa=ios.export(archives['iOS'],work,version,build,identity,source)
             pkg,store_bundles=store.export(archives['macOS'],work,version,build,identity)
-            for path,name in [(ipa,'YouTube-Dislike.ipa'),(pkg,'YouTube-Dislike-macOS.pkg'),(work/'public/YouTube-Dislike-macOS.zip','YouTube-Dislike-macOS.zip')]:
+            for path,name in [(ipa,'Zorro.ipa'),(pkg,'Zorro-macOS.pkg'),(work/'public/Zorro-macOS.zip','Zorro-macOS.zip')]:
                 shutil.copyfile(path,public/name)
             # No retry after an uncertain upload: next preflight refuses an existing number.
-            apple={'IOS':ios.upload(public/'YouTube-Dislike.ipa',build),
-                   'MAC_OS':store.upload(public/'YouTube-Dislike-macOS.pkg',build)}
+            apple={'IOS':ios.upload(public/'Zorro.ipa',build),
+                   'MAC_OS':store.upload(public/'Zorro-macOS.pkg',build)}
             manifest={'repository':REPO,'commit':commit,'workflow_commit':os.environ['GITHUB_SHA'],
                       'run_id':os.environ['GITHUB_RUN_ID'],'version':version,'build':build,
                       'tools':{'xcode':quiet('xcodebuild','-version').decode().strip(),

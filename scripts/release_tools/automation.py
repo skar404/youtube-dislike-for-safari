@@ -9,7 +9,7 @@ import tempfile
 from . import core
 
 REPO='skar404/youtube-dislike-for-safari'
-ASSETS={'YouTube-Dislike.ipa','YouTube-Dislike-macOS.pkg','YouTube-Dislike-macOS.zip','build-manifest.json','SHA256SUMS'}
+ASSETS={'Zorro.ipa','Zorro-macOS.pkg','Zorro-macOS.zip','build-manifest.json','SHA256SUMS'}
 
 def tag_name(tag):
     core.require(isinstance(tag,str) and re.fullmatch(r'v[1-9]\d*\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-build\.[1-9]\d*(?:-r[1-9]\d*)?)?',tag), 'Invalid release tag')

@@ -5,15 +5,15 @@ const copy = ru ? {
   extensionUnknown: 'Лайки и дизлайки — в кнопке расширения.', extensionOn: 'Расширение включено.', extensionOff: 'Расширение выключено.',
   setup: 'Настроить', settingsError: 'Не удалось открыть настройки Safari.',
   privacyTitle: 'Источник и приватность',
-  privacy: 'Статистика поступает из Return YouTube Dislike. Сервис получает ID видео и видит IP-адрес. Отправка голосов управляется в настройках расширения Safari.',
-  source: 'О Return YouTube Dislike ↗', feedback: 'Отправить отзыв',
+  privacy: 'Оценки даёт независимый открытый сервис. Он получает ID видео и видит IP-адрес. Отправка голосов управляется в настройках расширения Safari.',
+  source: 'Источник данных ↗', feedback: 'Отправить отзыв',
 } : {
   tagline: 'See dislikes again',
   extensionUnknown: 'Likes and dislikes in the extension toolbar button.', extensionOn: 'The extension is on.', extensionOff: 'The extension is off.',
   setup: 'Set up', settingsError: 'Safari settings could not be opened.',
   privacyTitle: 'Source & privacy',
-  privacy: 'Statistics come from Return YouTube Dislike. The service receives the video ID and sees your IP address. Manage vote submission in Safari extension settings.',
-  source: 'About Return YouTube Dislike ↗', feedback: 'Send feedback',
+  privacy: 'Estimates come from an independent open service. It receives the video ID and sees your IP address. Manage vote submission in Safari extension settings.',
+  source: 'Data source ↗', feedback: 'Send feedback',
 };
 document.documentElement.lang = ru ? 'ru' : 'en';
 for (const node of document.querySelectorAll('[data-i18n]')) node.textContent = copy[node.dataset.i18n];

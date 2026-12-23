@@ -34,11 +34,11 @@ def validate_extension_id(app_id, extension_id):
 
 def versions():
     p = policy()
-    project = (ROOT / 'YouTube Dislike.xcodeproj/project.pbxproj').read_text()
+    project = (ROOT / 'Zorro.xcodeproj/project.pbxproj').read_text()
     for key, value in [('MARKETING_VERSION',p['version']), ('CURRENT_PROJECT_VERSION',p['build'])]:
         found = re.findall(r'\b'+key+r' = ([\d.]+);', project)
         require(len(found) == 10 and set(found) == {value}, 'Inconsistent '+key)
-    manifest = json.loads((ROOT / 'YouTube Dislike Extension/Resources/manifest.json').read_text())
+    manifest = json.loads((ROOT / 'Zorro Extension/Resources/manifest.json').read_text())
     require(manifest['version'] == p['version'], 'WebExtension version differs')
     expected = {'page.malina.youtube-dislike':4, 'page.malina.youtube-dislike.macos-extension':2,
                 'page.malina.youtube-dislike.ios-extension':2, 'page.malina.youtube-dislike.ios-share':2}

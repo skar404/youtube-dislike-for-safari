@@ -1,11 +1,11 @@
-// RYD estimates in YouTube's own button. No page-to-extension message bridge.
+// Estimates in the video page's own button. No page-to-extension message bridge.
 (() => {
   'use strict';
   const isMobileLayout = () => location.hostname === 'm.youtube.com' ||
     !!document.querySelector('ytm-app, ytm-watch');
   const russian = (document.documentElement.lang || navigator.language).startsWith('ru');
-  const estimateText = russian ? 'Приблизительное число дизлайков по данным Return YouTube Dislike' :
-    'Estimated dislike count from Return YouTube Dislike';
+  const estimateText = russian ? 'Приблизительное число дизлайков, оценка независимого сервиса' :
+    'Estimated dislike count from an independent service';
   const exact = new Intl.NumberFormat(russian ? 'ru' : 'en');
   const compact = new Intl.NumberFormat(russian ? 'ru' : 'en', { notation: 'compact', maximumFractionDigits: 1 });
   let videoId, generation = 0, stats = null, estimateLabel = null, navigating = false;
@@ -179,7 +179,7 @@
       Date.now() - activation.at < 2000 ? activation : current;
     activation = null;
     pending = { ...action, at: Date.now(), confirmedAt: null };
-    // Capture listeners run before YouTube's handler. The observer/poll reads its result.
+    // Capture listeners run before the page's handler. The observer/poll reads its result.
   }, true);
   const observer = new MutationObserver(checkPending);
   observer.observe(document.documentElement, { subtree: true, childList: true, attributes: true,

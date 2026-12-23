@@ -37,7 +37,7 @@ class MacSigning(Signing):
 
     def configure(self, source, spec):
         targets = {name: t for name, t in spec['targets'].items() if t['platform'] == 'macOS'}
-        mapping = {'YouTube Dislike': 'MACOS_PROFILE_APP_BASE64', 'YouTube Dislike Extension': 'MACOS_PROFILE_SAFARI_BASE64'}
+        mapping = {'Zorro': 'MACOS_PROFILE_APP_BASE64', 'Zorro Extension': 'MACOS_PROFILE_SAFARI_BASE64'}
         core.require(set(targets) == set(mapping), 'macOS profile mapping differs')
         self.install_certificate('MACOS_CERTIFICATE_P12_BASE64', 'MACOS_CERTIFICATE_PASSWORD')
         for name, secret in mapping.items():
@@ -89,7 +89,7 @@ class MacSigning(Signing):
         core.run('codesign', '--verify', '--deep', '--strict', app)
         core.run('spctl', '--assess', '--type', 'execute', app)
         # Stapling changes bytes; only package/hash/attest the final stapled app.
-        artifact = output / 'public/YouTube-Dislike-macOS.zip'
+        artifact = output / 'public/Zorro-macOS.zip'
         core.run('ditto', '-c', '-k', '--keepParent', app, artifact)
         return {'name': artifact.name, 'sha256': core.sha(artifact), 'notarization_status': result['status'],
                 'notarization_id': result['id'], 'architectures': ['arm64', 'x86_64'],

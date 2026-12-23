@@ -1,7 +1,7 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { webcrypto, createHash } = require('node:crypto');
-const { createBackground, solvePuzzle, parseStats, videoFromURL, KEY, TTL } = require('../YouTube Dislike Extension/Resources/background.js');
+const { createBackground, solvePuzzle, parseStats, videoFromURL, KEY, TTL } = require('../Zorro Extension/Resources/background.js');
 const A = 'YLUD8tKK5yM', B = 'Ab5EIsr6_xc';
 const puzzle = { challenge: 'AAAAAAAAAAAAAAAAAAAAAA==', difficulty: 0 };
 const response = (json = true, status = 200, headers = {}) => ({ ok: status >= 200 && status < 300, status, headers: { get: name => headers[name] }, json: async () => json });

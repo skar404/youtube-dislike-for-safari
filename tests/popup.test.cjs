@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const { JSDOM } = require('jsdom');
-const path = 'YouTube Dislike Extension/Resources/';
+const path = 'Zorro Extension/Resources/';
 const flush = () => new Promise(r => setImmediate(r));
 function setup(t, language = 'en', responder = async () => ({ ok: true, enabled: true, pending: 0 }), page = 'settings.html') {
   const dom = new JSDOM(fs.readFileSync(path + page, 'utf8'), { runScripts: 'outside-only' });
@@ -60,5 +60,5 @@ test('compact popup shows only statistics, preserving zero; other pages show a s
   const empty = setup(t, 'ru', async () => ({ ok: false, error: 'no-video' }), 'popup.html');
   await flush();
   assert.equal(empty.document.querySelector('#video-stats').hidden, true);
-  assert.match(empty.document.querySelector('#video-status').textContent, /YouTube/);
+  assert.match(empty.document.querySelector('#video-status').textContent, /supported site|поддерживаемом сайте/);
 });

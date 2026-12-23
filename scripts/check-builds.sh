@@ -5,9 +5,9 @@ trap 'rm -rf "$work"' EXIT
 xcodebuild -version
 swift --version
 for platform in macOS 'iOS Simulator' iOS; do
-  scheme='YouTube Dislike iOS'
-  if [[ "$platform" == macOS ]]; then scheme='YouTube Dislike macOS'; fi
-  if ! xcodebuild -quiet -project 'YouTube Dislike.xcodeproj' -scheme "$scheme" -configuration Release \
+  scheme='Zorro iOS'
+  if [[ "$platform" == macOS ]]; then scheme='Zorro macOS'; fi
+  if ! xcodebuild -quiet -project 'Zorro.xcodeproj' -scheme "$scheme" -configuration Release \
     -destination "generic/platform=$platform" -derivedDataPath "$work/$platform" \
     CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build > "$work/build.log" 2>&1; then
     # Compiler diagnostics only; full logs stay local and are removed.

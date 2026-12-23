@@ -32,7 +32,7 @@ class MacStoreSigning(Signing):
 
     def configure(self, source, spec):
         targets = {name: t for name, t in spec['targets'].items() if t['platform'] == 'macOS'}
-        mapping = {'YouTube Dislike': 'MACOS_STORE_PROFILE_APP_BASE64', 'YouTube Dislike Extension': 'MACOS_STORE_PROFILE_SAFARI_BASE64'}
+        mapping = {'Zorro': 'MACOS_STORE_PROFILE_APP_BASE64', 'Zorro Extension': 'MACOS_STORE_PROFILE_SAFARI_BASE64'}
         core.require(set(targets) == set(mapping), 'Mac App Store profile mapping differs')
         # The iOS signing keychain already supplies the Apple Distribution identity.
         # Add an installer identity in a nested keychain; unwind in reverse order.

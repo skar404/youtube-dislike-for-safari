@@ -1,20 +1,20 @@
-# YouTube Dislike for Safari
+# Zorro for Safari
 
-[![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/us/app/zorro-dislikes-for-youtube/id6829810650)
+[![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6829810650)
 
-Safari extension for **macOS 13+ and iOS/iPadOS 16+**. It shows the Return YouTube
-Dislike (RYD) estimate in YouTube's own dislike button, prefixed with `≈`. The
+Safari extension for **macOS 13+ and iOS/iPadOS 16+**. It shows an
+estimated dislike count in the video page's own dislike button, prefixed with `≈`. The
 hover tooltip gives the exact estimated value. There is no extra votes panel.
-If statistics cannot be loaded, YouTube's original button remains available.
+If statistics cannot be loaded, the page's original button remains available.
 
 The extension supports known desktop/mobile video and Shorts controls, SPA
 navigation, replaced controls and back-forward page restoration. Unknown voting
-markup is skipped. YouTube can change its markup; device checks remain essential.
+markup is skipped. The site can change its markup; device checks remain essential.
 
 ## Voting and settings
 
-Sending new votes to RYD is **on by default**. The compact popup contains two counters. The Safari extension options page provides
-a switch, delivery status, an explanation of shared data and a link to RYD. Russian is used
+Sending new votes to the estimate service is **on by default**. The compact popup contains two counters. The Safari extension options page provides
+a switch, delivery status, an explanation of shared data and a link to the data source. Russian is used
 for Russian UI language; other languages use English. The count is never changed
 locally to pretend the server has counted a vote.
 
@@ -23,7 +23,7 @@ stable, explicit change in both native `aria-pressed` states is eligible. Openin
 a video never submits an existing vote. Synthetic clicks, unknown button states,
 unchanged state, a visible dialog and stale navigation are rejected. Each intent
 is bound to the video ID at activation. Values are like `1`, dislike `-1`, and
-withdrawal `0`. Submission failure does not interfere with YouTube voting.
+withdrawal `0`. Submission failure does not interfere with voting on the page.
 
 Network operations run in the non-persistent background. Registration is lazy:
 `/puzzle/registration` GET → solve SHA-512 challenge → POST confirmation. Voting
@@ -44,9 +44,9 @@ timer. Safari can delay alarms while suspended, so delivery is best effort.
 - Queue: at most 100 video IDs; each job expires after 24 hours. Expiry and other
   terminal failures are visible in the options page.
 - Each SHA-512 challenge: at most 250,000 hashes and 2 seconds; malformed or
-  excessive challenges fail without blocking YouTube.
+  excessive challenges fail without blocking the page.
 - Disabling submission clears pending work and aborts active requests where
-  possible. A vote already accepted by RYD cannot be recalled by this switch.
+  possible. A vote already accepted by the service cannot be recalled by this switch.
 
 After a process dies at an uncertain network boundary, an active vote may be
 replayed before the next state. The API expresses a user's vote state, not an
@@ -61,7 +61,7 @@ This grant does not cover inherited or other third-party material. Read the
 ## Release status
 
 The app is published on the App Store as
-[Zorro Dislikes for YouTube](https://apps.apple.com/us/app/zorro-dislikes-for-youtube/id6829810650).
+[Zorro: Video Dislike Counts](https://apps.apple.com/app/id6829810650).
 Public CI checks source and unsigned builds. Signed tags trigger the release
 pipeline after source verification; signing and Apple uploads require the
 configured certificates and profiles. App Review submission is not automated.
@@ -71,22 +71,22 @@ inherited code.
 
 ## Installation
 
-Install **Zorro Dislikes for YouTube** from the [App Store](https://apps.apple.com/us/app/zorro-dislikes-for-youtube/id6829810650).
-To build from source, open `YouTube Dislike.xcodeproj` in Xcode. Shared schemes are
-`YouTube Dislike macOS` and `YouTube Dislike iOS`. Both extension targets package
-exactly the same files from `YouTube Dislike Extension/Resources`.
+Install **Zorro: Video Dislike Counts** from the [App Store](https://apps.apple.com/app/id6829810650).
+To build from source, open `Zorro.xcodeproj` in Xcode. Shared schemes are
+`Zorro macOS` and `Zorro iOS`. Both extension targets package
+exactly the same files from `Zorro Extension/Resources`.
 
-On Mac, run the app and open Safari Extensions settings. Enable YouTube Dislike
-and allow access to YouTube. If the toolbar button is hidden, add YouTube Dislike
+On Mac, run the app and open Safari Extensions settings. Enable Zorro
+and allow access to the websites Safari lists. If the toolbar button is hidden, add Zorro
 using View → Customize Toolbar. Avoid registering several development builds
 with the same bundle identifier in Safari simultaneously.
 
 On iPhone/iPad, run the containing app, then enable the extension in Settings →
 Apps → Safari → Extensions (Settings → Safari → Extensions on iOS 16–17). Allow
-YouTube and, if requested, the RYD API. Open YouTube **in Safari**; extensions do
-not run inside the native YouTube app. The containing app includes these steps.
+the websites Safari lists. Open a video **in Safari**; extensions do
+not run inside other apps. The containing app includes these steps.
 
-Version is **2026.11.1 (4)**. Both containing apps use `page.malina.youtube-dislike`;
+Version is **2026.12.1 (5)**. Both containing apps use `page.malina.youtube-dislike`;
 Safari extensions use `.macos-extension` and `.ios-extension`, and the share extension
 uses `.ios-share`. New IDs install separately from the old development apps; local
 extension data does not migrate. No developer team is committed. For local signing,
@@ -98,13 +98,13 @@ it with `-xcconfig`. CI supplies signing settings only in its protected environm
 ```sh
 npm ci
 npm test
-xcodebuild -project 'YouTube Dislike.xcodeproj' -scheme 'YouTube Dislike macOS' -configuration Release -destination 'generic/platform=macOS' build
-xcodebuild -project 'YouTube Dislike.xcodeproj' -scheme 'YouTube Dislike iOS' -configuration Release -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
-xcodebuild -project 'YouTube Dislike.xcodeproj' -scheme 'YouTube Dislike iOS' -configuration Release -destination 'generic/platform=iOS' build
+xcodebuild -project 'Zorro.xcodeproj' -scheme 'Zorro macOS' -configuration Release -destination 'generic/platform=macOS' build
+xcodebuild -project 'Zorro.xcodeproj' -scheme 'Zorro iOS' -configuration Release -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+xcodebuild -project 'Zorro.xcodeproj' -scheme 'Zorro iOS' -configuration Release -destination 'generic/platform=iOS' build
 ```
 
 Tests use jsdom, mocked WebExtension APIs, mocked HTTP and real SHA-512 vectors.
-They never contact the live RYD voting API. They cover rendering, navigation,
+They never contact the live voting API. They cover rendering, navigation,
 trusted-intent gates, protocol confirmations, multi-tab ordering/coalescing,
 restarts, storage failure, opt-out, timeout/retry budgets, 401/429, expiry,
 validation and popup localization. jsdom cannot manufacture trusted native input;
@@ -118,14 +118,18 @@ remaining matrix.
 
 See [PRIVACY.md](PRIVACY.md). There are no analytics or advertising SDKs.
 
-The protocol follows the [official RYD source](https://raw.githubusercontent.com/Anarios/return-youtube-dislike/main/Extensions/UserScript/Return%20Youtube%20Dislike.user.js).
+Estimates are provided by the independent open service at
+[returnyoutubedislike.com](https://returnyoutubedislike.com/); the protocol follows
+its [public source](https://github.com/Anarios/return-youtube-dislike). The exact
+website match patterns are in `Zorro Extension/Resources/manifest.json`. Zorro is not
+affiliated with the service or with any video website.
 Background lifecycle design follows [Apple's Safari Web Extension guidance](https://developer.apple.com/videos/play/wwdc2021/10027/).
 
 ## iOS share-sheet experiment
 
-Share a YouTube link from YouTube or Safari → More → YouTube Dislike. The new
+Share a video link from Safari or a video app → More → Zorro. The new
 Share Extension displays statistics directly, with loading, retry and Done
-controls. It supports watch, Shorts, live and youtu.be links; no vote is sent.
+controls. It supports watch, short, live and shortened links; no vote is sent.
 This is the first delivery experiment. Push notifications and Live Activities
 are not implemented. A Live Activity started from the foreground app would be
 a different flow; APNs delivery would additionally require a server.
@@ -133,8 +137,8 @@ a different flow; APNs delivery would additionally require a server.
 Native validation checks:
 
 ```sh
-swiftc 'YouTube Dislike Share/VideoStatistics.swift' tests/share-statistics.swift -o /tmp/ryd-share-tests
-/tmp/ryd-share-tests
+swiftc 'Zorro Share/VideoStatistics.swift' tests/share-statistics.swift -o /tmp/zorro-share-tests
+/tmp/zorro-share-tests
 ```
 
 See [share experiment](docs/share-experiment.md) for verification boundaries.

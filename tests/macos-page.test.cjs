@@ -3,11 +3,11 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const { JSDOM } = require('jsdom');
 test('macOS setup displays version and settings status without video lookup', t => {
-  const dom = new JSDOM(fs.readFileSync('YouTube Dislike/Base.lproj/Main.html', 'utf8'), { runScripts: 'outside-only' });
+  const dom = new JSDOM(fs.readFileSync('Zorro/Base.lproj/Main.html', 'utf8'), { runScripts: 'outside-only' });
   t.after(() => dom.window.close());
   const requests = [];
   dom.window.webkit = { messageHandlers: { controller: { postMessage: body => requests.push(body) } } };
-  dom.window.eval(fs.readFileSync('YouTube Dislike/Resources/Script.js', 'utf8'));
+  dom.window.eval(fs.readFileSync('Zorro/Resources/Script.js', 'utf8'));
   const d = dom.window.document;
   assert.equal(d.querySelector('form'), null);
   assert.equal(requests.length, 0);

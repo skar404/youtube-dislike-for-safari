@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const { JSDOM } = require('jsdom');
-const source = fs.readFileSync('YouTube Dislike Extension/Resources/content.js', 'utf8');
+const source = fs.readFileSync('Zorro Extension/Resources/content.js', 'utf8');
 const A = 'YLUD8tKK5yM', B = 'Ab5EIsr6_xc';
 const modern = '<segmented-like-dislike-button-view-model><like-button-view-model><button aria-pressed="false"><span role="text">1.8K</span></button></like-button-view-model><dislike-button-view-model><button aria-pressed="false"><span role="text">Dislike</span></button></dislike-button-view-model></segmented-like-dislike-button-view-model>';
 const old = '<ytd-segmented-like-dislike-button-renderer><div><button aria-pressed="false"><span id="text">1.8K</span></button></div><div><button aria-pressed="false"><span id="text">Dislike</span></button></div></ytd-segmented-like-dislike-button-renderer>';

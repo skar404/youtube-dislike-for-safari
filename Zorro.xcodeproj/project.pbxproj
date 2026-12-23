@@ -20,7 +20,7 @@
 		3CE0F7A1276E21B5009A4CC6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CE0F7A0276E21B5009A4CC6 /* ViewController.swift */; };
 		3CE0F7A4276E21B5009A4CC6 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7A2276E21B5009A4CC6 /* Main.storyboard */; };
 		3CE0F7A6276E21B7009A4CC6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7A5276E21B7009A4CC6 /* Assets.xcassets */; };
-		3CE0F7AE276E21B7009A4CC6 /* YouTube Dislike Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 3CE0F7AD276E21B7009A4CC6 /* YouTube Dislike Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3CE0F7AE276E21B7009A4CC6 /* Zorro Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 3CE0F7AD276E21B7009A4CC6 /* Zorro Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		3CE0F7B3276E21B7009A4CC6 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CE0F7B2276E21B7009A4CC6 /* SafariWebExtensionHandler.swift */; };
 		3CE0F7B6276E21B7009A4CC6 /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7B5276E21B7009A4CC6 /* _locales */; };
 		3CE0F7B8276E21B7009A4CC6 /* images in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7B7276E21B7009A4CC6 /* images */; };
@@ -32,16 +32,16 @@
 		3CE0F7C4276E21B7009A4CC6 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7C3276E21B7009A4CC6 /* popup.js */; };
 		46C17E0564CC554E9BAAEE25 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7BF276E21B7009A4CC6 /* popup.html */; };
 		539C7FCF16753314946CD034 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7BB276E21B7009A4CC6 /* background.js */; };
-		5574598F83C672BEF560E993 /* YouTubeDislikeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C5731632FA53A6E8CBA514 /* YouTubeDislikeApp.swift */; };
+		5574598F83C672BEF560E993 /* ZorroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C5731632FA53A6E8CBA514 /* ZorroApp.swift */; };
 		7B097B0A6DF4A52749781D62 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7C3276E21B7009A4CC6 /* popup.js */; };
 		88B7B3C090FDEFFCC7BEBBE9 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7C1276E21B7009A4CC6 /* popup.css */; };
 		94F505BA89E47E886B21778F /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25DE5BB743999668FB95362C /* ShareViewController.swift */; };
 		A38F1C65DAE3229B2134A6F1 /* VideoStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F488A6F815B5FCD84F5C6030 /* VideoStatistics.swift */; };
 		A9DDACA894D2DE089CADFE2E /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CE0F7B2276E21B7009A4CC6 /* SafariWebExtensionHandler.swift */; };
 		B337DE8F98B0238B619CF8CE /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7BD276E21B7009A4CC6 /* content.js */; };
-		B939FBB77A56D7598A078299 /* YouTube Dislike Share.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 1E9FB79B236BCCA6FE37E4D4 /* YouTube Dislike Share.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B939FBB77A56D7598A078299 /* Zorro Share.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 1E9FB79B236BCCA6FE37E4D4 /* Zorro Share.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		CF67767E3527D21B8465044C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3DD52F8FECB7CFD5D85F494A /* Assets.xcassets */; };
-		E53C80347B0DA59366AE3E44 /* YouTube Dislike iOS Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8BDDE82A6780CAB39A659069 /* YouTube Dislike iOS Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E53C80347B0DA59366AE3E44 /* Zorro iOS Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8BDDE82A6780CAB39A659069 /* Zorro iOS Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		FA41CE28001EFA11EC78946C /* images in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7B7276E21B7009A4CC6 /* images */; };
 		FAD26EC8A6E9B7C13B56395D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F347B4D8E92655096C5A99CF /* Foundation.framework */; };
 		FCEDE3A051F55F70301DE975 /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 3CE0F7B5276E21B7009A4CC6 /* _locales */; };
@@ -55,21 +55,21 @@
 			containerPortal = 3CE0F789276E21B5009A4CC6 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 3CE0F7AC276E21B7009A4CC6;
-			remoteInfo = "YouTube Dislike Extension";
+			remoteInfo = "Zorro Extension";
 		};
 		448D3310FC6863EB3165F8A7 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 3CE0F789276E21B5009A4CC6 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = C233AA26C55CFD09E6E701B3;
-			remoteInfo = "YouTube Dislike iOS Extension";
+			remoteInfo = "Zorro iOS Extension";
 		};
 		B9E5F1BAC41234601C94BC50 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 3CE0F789276E21B5009A4CC6 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 8449D1D27FC5D65F369314E9;
-			remoteInfo = "YouTube Dislike Share";
+			remoteInfo = "Zorro Share";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -80,7 +80,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				3CE0F7AE276E21B7009A4CC6 /* YouTube Dislike Extension.appex in Embed App Extensions */,
+				3CE0F7AE276E21B7009A4CC6 /* Zorro Extension.appex in Embed App Extensions */,
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -91,8 +91,8 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				E53C80347B0DA59366AE3E44 /* YouTube Dislike iOS Extension.appex in Embed App Extensions */,
-				B939FBB77A56D7598A078299 /* YouTube Dislike Share.appex in Embed App Extensions */,
+				E53C80347B0DA59366AE3E44 /* Zorro iOS Extension.appex in Embed App Extensions */,
+				B939FBB77A56D7598A078299 /* Zorro Share.appex in Embed App Extensions */,
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -101,9 +101,9 @@
 
 /* Begin PBXFileReference section */
         EE1300000000000000000003 /* BuildIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/BuildIdentity.swift; sourceTree = SOURCE_ROOT; };
-		1E9FB79B236BCCA6FE37E4D4 /* YouTube Dislike Share.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "YouTube Dislike Share.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E9FB79B236BCCA6FE37E4D4 /* Zorro Share.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Zorro Share.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		25DE5BB743999668FB95362C /* ShareViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
-		3CE0F791276E21B5009A4CC6 /* YouTube Dislike.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "YouTube Dislike.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3CE0F791276E21B5009A4CC6 /* Zorro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Zorro.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3CE0F794276E21B5009A4CC6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		3CE0F798276E21B5009A4CC6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = ../Base.lproj/Main.html; sourceTree = "<group>"; };
 		3CE0F79A276E21B5009A4CC6 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
@@ -112,9 +112,8 @@
 		3CE0F7A0276E21B5009A4CC6 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		3CE0F7A3276E21B5009A4CC6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		3CE0F7A5276E21B7009A4CC6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		3CE0F7A7276E21B7009A4CC6 /* YouTube_Dislike.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = YouTube_Dislike.entitlements; sourceTree = "<group>"; };
-		3CE0F7A8276E21B7009A4CC6 /* YouTube Dislike.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "YouTube Dislike.entitlements"; sourceTree = "<group>"; };
-		3CE0F7AD276E21B7009A4CC6 /* YouTube Dislike Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "YouTube Dislike Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3CE0F7A8276E21B7009A4CC6 /* Zorro.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Zorro.entitlements"; sourceTree = "<group>"; };
+		3CE0F7AD276E21B7009A4CC6 /* Zorro Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Zorro Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3CE0F7B2276E21B7009A4CC6 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
 		3CE0F7B5276E21B7009A4CC6 /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; path = _locales; sourceTree = "<group>"; };
 		3CE0F7B7276E21B7009A4CC6 /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; path = images; sourceTree = "<group>"; };
@@ -125,13 +124,13 @@
 		3CE0F7C1276E21B7009A4CC6 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
 		3CE0F7C3276E21B7009A4CC6 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
 		3CE0F7C5276E21B7009A4CC6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		3CE0F7C6276E21B7009A4CC6 /* YouTube_Dislike_Extension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = YouTube_Dislike_Extension.entitlements; sourceTree = "<group>"; };
+		3CE0F7C6276E21B7009A4CC6 /* Zorro_Extension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Zorro_Extension.entitlements; sourceTree = "<group>"; };
 		3DD52F8FECB7CFD5D85F494A /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4641DF0BAC453FD53105C6EB /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		5280EA227B81C5FEBA15CB5B /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		52C5731632FA53A6E8CBA514 /* YouTubeDislikeApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = YouTubeDislikeApp.swift; sourceTree = "<group>"; };
-		8BDDE82A6780CAB39A659069 /* YouTube Dislike iOS Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "YouTube Dislike iOS Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C291F61B9EA36F4E090B1E71 /* YouTube Dislike iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "YouTube Dislike iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		52C5731632FA53A6E8CBA514 /* ZorroApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ZorroApp.swift; sourceTree = "<group>"; };
+		8BDDE82A6780CAB39A659069 /* Zorro iOS Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Zorro iOS Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C291F61B9EA36F4E090B1E71 /* Zorro iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Zorro iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F347B4D8E92655096C5A99CF /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		F488A6F815B5FCD84F5C6030 /* VideoStatistics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VideoStatistics.swift; sourceTree = "<group>"; };
 		EE1200000000000000000003 /* settings.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = settings.html; sourceTree = "<group>"; };
@@ -179,15 +178,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		23A859AE97C28C9840622856 /* YouTube Dislike Share */ = {
+		23A859AE97C28C9840622856 /* Zorro Share */ = {
 			isa = PBXGroup;
 			children = (
 				25DE5BB743999668FB95362C /* ShareViewController.swift */,
 				F488A6F815B5FCD84F5C6030 /* VideoStatistics.swift */,
 				5280EA227B81C5FEBA15CB5B /* Info.plist */,
 			);
-			name = "YouTube Dislike Share";
-			path = "YouTube Dislike Share";
+			name = "Zorro Share";
+			path = "Zorro Share";
 			sourceTree = "<group>";
 		};
 		32F1AF4A3FA7AA1CD1B15104 /* iOS */ = {
@@ -202,39 +201,38 @@
 		3CE0F788276E21B5009A4CC6 = {
 			isa = PBXGroup;
 			children = (
-				3CE0F793276E21B5009A4CC6 /* YouTube Dislike */,
-				3CE0F7B1276E21B7009A4CC6 /* YouTube Dislike Extension */,
+				3CE0F793276E21B5009A4CC6 /* Zorro */,
+				3CE0F7B1276E21B7009A4CC6 /* Zorro Extension */,
 				3CE0F792276E21B5009A4CC6 /* Products */,
-				DB8E00437EF80D84A99EA744 /* YouTube Dislike iOS */,
+				DB8E00437EF80D84A99EA744 /* Zorro iOS */,
 				B0834830FBA2B63051665043 /* Frameworks */,
-				23A859AE97C28C9840622856 /* YouTube Dislike Share */,
+				23A859AE97C28C9840622856 /* Zorro Share */,
 			);
 			sourceTree = "<group>";
 		};
 		3CE0F792276E21B5009A4CC6 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3CE0F791276E21B5009A4CC6 /* YouTube Dislike.app */,
-				3CE0F7AD276E21B7009A4CC6 /* YouTube Dislike Extension.appex */,
-				C291F61B9EA36F4E090B1E71 /* YouTube Dislike iOS.app */,
-				8BDDE82A6780CAB39A659069 /* YouTube Dislike iOS Extension.appex */,
-				1E9FB79B236BCCA6FE37E4D4 /* YouTube Dislike Share.appex */,
+				3CE0F791276E21B5009A4CC6 /* Zorro.app */,
+				3CE0F7AD276E21B7009A4CC6 /* Zorro Extension.appex */,
+				C291F61B9EA36F4E090B1E71 /* Zorro iOS.app */,
+				8BDDE82A6780CAB39A659069 /* Zorro iOS Extension.appex */,
+				1E9FB79B236BCCA6FE37E4D4 /* Zorro Share.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		3CE0F793276E21B5009A4CC6 /* YouTube Dislike */ = {
+		3CE0F793276E21B5009A4CC6 /* Zorro */ = {
 			isa = PBXGroup;
 			children = (
 				3CE0F794276E21B5009A4CC6 /* AppDelegate.swift */,
 				3CE0F7A0276E21B5009A4CC6 /* ViewController.swift */,
 				3CE0F7A2276E21B5009A4CC6 /* Main.storyboard */,
 				3CE0F7A5276E21B7009A4CC6 /* Assets.xcassets */,
-				3CE0F7A7276E21B7009A4CC6 /* YouTube_Dislike.entitlements */,
-				3CE0F7A8276E21B7009A4CC6 /* YouTube Dislike.entitlements */,
+				3CE0F7A8276E21B7009A4CC6 /* Zorro.entitlements */,
 				3CE0F796276E21B5009A4CC6 /* Resources */,
 			);
-			path = "YouTube Dislike";
+			path = "Zorro";
 			sourceTree = "<group>";
 		};
 		3CE0F796276E21B5009A4CC6 /* Resources */ = {
@@ -248,15 +246,15 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		3CE0F7B1276E21B7009A4CC6 /* YouTube Dislike Extension */ = {
+		3CE0F7B1276E21B7009A4CC6 /* Zorro Extension */ = {
 			isa = PBXGroup;
 			children = (
 				3CE0F7B2276E21B7009A4CC6 /* SafariWebExtensionHandler.swift */,
 				3CE0F7C5276E21B7009A4CC6 /* Info.plist */,
-				3CE0F7C6276E21B7009A4CC6 /* YouTube_Dislike_Extension.entitlements */,
+				3CE0F7C6276E21B7009A4CC6 /* Zorro_Extension.entitlements */,
 				3CE0F7B4276E21B7009A4CC6 /* Resources */,
 			);
-			path = "YouTube Dislike Extension";
+			path = "Zorro Extension";
 			sourceTree = "<group>";
 		};
 		3CE0F7B4276E21B7009A4CC6 /* Resources */ = {
@@ -283,22 +281,22 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		DB8E00437EF80D84A99EA744 /* YouTube Dislike iOS */ = {
+		DB8E00437EF80D84A99EA744 /* Zorro iOS */ = {
 			isa = PBXGroup;
 			children = (
-				52C5731632FA53A6E8CBA514 /* YouTubeDislikeApp.swift */,
+				52C5731632FA53A6E8CBA514 /* ZorroApp.swift */,
 				3DD52F8FECB7CFD5D85F494A /* Assets.xcassets */,
 			);
-			name = "YouTube Dislike iOS";
-			path = "YouTube Dislike iOS";
+			name = "Zorro iOS";
+			path = "Zorro iOS";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3CE0F790276E21B5009A4CC6 /* YouTube Dislike */ = {
+		3CE0F790276E21B5009A4CC6 /* Zorro */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3CE0F7CD276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "YouTube Dislike" */;
+			buildConfigurationList = 3CE0F7CD276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "Zorro" */;
 			buildPhases = (
 				3CE0F78D276E21B5009A4CC6 /* Sources */,
 				3CE0F78E276E21B5009A4CC6 /* Frameworks */,
@@ -310,14 +308,14 @@
 			dependencies = (
 				3CE0F7B0276E21B7009A4CC6 /* PBXTargetDependency */,
 			);
-			name = "YouTube Dislike";
-			productName = "YouTube Dislike";
-			productReference = 3CE0F791276E21B5009A4CC6 /* YouTube Dislike.app */;
+			name = "Zorro";
+			productName = "Zorro";
+			productReference = 3CE0F791276E21B5009A4CC6 /* Zorro.app */;
 			productType = "com.apple.product-type.application";
 		};
-		3CE0F7AC276E21B7009A4CC6 /* YouTube Dislike Extension */ = {
+		3CE0F7AC276E21B7009A4CC6 /* Zorro Extension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3CE0F7C9276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "YouTube Dislike Extension" */;
+			buildConfigurationList = 3CE0F7C9276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "Zorro Extension" */;
 			buildPhases = (
 				3CE0F7A9276E21B7009A4CC6 /* Sources */,
 				3CE0F7AA276E21B7009A4CC6 /* Frameworks */,
@@ -327,14 +325,14 @@
 			);
 			dependencies = (
 			);
-			name = "YouTube Dislike Extension";
-			productName = "YouTube Dislike Extension";
-			productReference = 3CE0F7AD276E21B7009A4CC6 /* YouTube Dislike Extension.appex */;
+			name = "Zorro Extension";
+			productName = "Zorro Extension";
+			productReference = 3CE0F7AD276E21B7009A4CC6 /* Zorro Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		4C724C3C4777F789E0C2C45F /* YouTube Dislike iOS */ = {
+		4C724C3C4777F789E0C2C45F /* Zorro iOS */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 460289208CA6627D4E0CB7C5 /* Build configuration list for PBXNativeTarget "YouTube Dislike iOS" */;
+			buildConfigurationList = 460289208CA6627D4E0CB7C5 /* Build configuration list for PBXNativeTarget "Zorro iOS" */;
 			buildPhases = (
 				867360E325DEBD649F7668E3 /* Sources */,
 				1F89D33E605CF9D137B8B1E1 /* Frameworks */,
@@ -347,14 +345,14 @@
 				653E5472F784EE8C9A249A42 /* PBXTargetDependency */,
 				220F2F93B91CC02A1A624DFB /* PBXTargetDependency */,
 			);
-			name = "YouTube Dislike iOS";
-			productName = "YouTube Dislike iOS";
-			productReference = C291F61B9EA36F4E090B1E71 /* YouTube Dislike iOS.app */;
+			name = "Zorro iOS";
+			productName = "Zorro iOS";
+			productReference = C291F61B9EA36F4E090B1E71 /* Zorro iOS.app */;
 			productType = "com.apple.product-type.application";
 		};
-		8449D1D27FC5D65F369314E9 /* YouTube Dislike Share */ = {
+		8449D1D27FC5D65F369314E9 /* Zorro Share */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5F66F62AE4E84654A10483FE /* Build configuration list for PBXNativeTarget "YouTube Dislike Share" */;
+			buildConfigurationList = 5F66F62AE4E84654A10483FE /* Build configuration list for PBXNativeTarget "Zorro Share" */;
 			buildPhases = (
 				4941D19976CBD52F02A4A429 /* Sources */,
 				E7BDE2566E8F001CCBDDBD37 /* Frameworks */,
@@ -364,14 +362,14 @@
 			);
 			dependencies = (
 			);
-			name = "YouTube Dislike Share";
-			productName = "YouTube Dislike Share";
-			productReference = 1E9FB79B236BCCA6FE37E4D4 /* YouTube Dislike Share.appex */;
+			name = "Zorro Share";
+			productName = "Zorro Share";
+			productReference = 1E9FB79B236BCCA6FE37E4D4 /* Zorro Share.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		C233AA26C55CFD09E6E701B3 /* YouTube Dislike iOS Extension */ = {
+		C233AA26C55CFD09E6E701B3 /* Zorro iOS Extension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F531F2FC3D6AB1D948CAC263 /* Build configuration list for PBXNativeTarget "YouTube Dislike iOS Extension" */;
+			buildConfigurationList = F531F2FC3D6AB1D948CAC263 /* Build configuration list for PBXNativeTarget "Zorro iOS Extension" */;
 			buildPhases = (
 				A3A7BA328C050C756640F06E /* Sources */,
 				D354EB2B43A90268E2C57EB6 /* Frameworks */,
@@ -381,9 +379,9 @@
 			);
 			dependencies = (
 			);
-			name = "YouTube Dislike iOS Extension";
-			productName = "YouTube Dislike iOS Extension";
-			productReference = 8BDDE82A6780CAB39A659069 /* YouTube Dislike iOS Extension.appex */;
+			name = "Zorro iOS Extension";
+			productName = "Zorro iOS Extension";
+			productReference = 8BDDE82A6780CAB39A659069 /* Zorro iOS Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -404,7 +402,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 3CE0F78C276E21B5009A4CC6 /* Build configuration list for PBXProject "YouTube Dislike" */;
+			buildConfigurationList = 3CE0F78C276E21B5009A4CC6 /* Build configuration list for PBXProject "Zorro" */;
 			compatibilityVersion = "Xcode 13.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -417,11 +415,11 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3CE0F790276E21B5009A4CC6 /* YouTube Dislike */,
-				3CE0F7AC276E21B7009A4CC6 /* YouTube Dislike Extension */,
-				4C724C3C4777F789E0C2C45F /* YouTube Dislike iOS */,
-				C233AA26C55CFD09E6E701B3 /* YouTube Dislike iOS Extension */,
-				8449D1D27FC5D65F369314E9 /* YouTube Dislike Share */,
+				3CE0F790276E21B5009A4CC6 /* Zorro */,
+				3CE0F7AC276E21B7009A4CC6 /* Zorro Extension */,
+				4C724C3C4777F789E0C2C45F /* Zorro iOS */,
+				C233AA26C55CFD09E6E701B3 /* Zorro iOS Extension */,
+				8449D1D27FC5D65F369314E9 /* Zorro Share */,
 			);
 		};
 /* End PBXProject section */
@@ -521,7 +519,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5574598F83C672BEF560E993 /* YouTubeDislikeApp.swift in Sources */,
+				5574598F83C672BEF560E993 /* ZorroApp.swift in Sources */,
                 EE1300000000000000000002 /* BuildIdentity.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -539,19 +537,19 @@
 /* Begin PBXTargetDependency section */
 		220F2F93B91CC02A1A624DFB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = "YouTube Dislike Share";
-			target = 8449D1D27FC5D65F369314E9 /* YouTube Dislike Share */;
+			name = "Zorro Share";
+			target = 8449D1D27FC5D65F369314E9 /* Zorro Share */;
 			targetProxy = B9E5F1BAC41234601C94BC50 /* PBXContainerItemProxy */;
 		};
 		3CE0F7B0276E21B7009A4CC6 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 3CE0F7AC276E21B7009A4CC6 /* YouTube Dislike Extension */;
+			target = 3CE0F7AC276E21B7009A4CC6 /* Zorro Extension */;
 			targetProxy = 3CE0F7AF276E21B7009A4CC6 /* PBXContainerItemProxy */;
 		};
 		653E5472F784EE8C9A249A42 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = "YouTube Dislike iOS Extension";
-			target = C233AA26C55CFD09E6E701B3 /* YouTube Dislike iOS Extension */;
+			name = "Zorro iOS Extension";
+			target = C233AA26C55CFD09E6E701B3 /* Zorro iOS Extension */;
 			targetProxy = 448D3310FC6863EB3165F8A7 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -583,7 +581,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
@@ -597,7 +595,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -615,10 +613,10 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
+				INFOPLIST_FILE = "Zorro Extension/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -626,7 +624,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike.ios-extension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -757,13 +755,13 @@
 		3CE0F7CA276E21B7009A4CC6 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = "YouTube Dislike Extension/YouTube_Dislike_Extension.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Zorro Extension/Zorro_Extension.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
+				INFOPLIST_FILE = "Zorro Extension/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -772,7 +770,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -788,13 +786,13 @@
 		3CE0F7CB276E21B7009A4CC6 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = "YouTube Dislike Extension/YouTube_Dislike_Extension.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Zorro Extension/Zorro_Extension.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
+				INFOPLIST_FILE = "Zorro Extension/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -803,7 +801,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -822,10 +820,10 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "YouTube Dislike/YouTube Dislike.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Zorro/Zorro.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -839,7 +837,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -859,10 +857,10 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "YouTube Dislike/YouTube Dislike.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Zorro/Zorro.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -876,7 +874,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -897,7 +895,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
@@ -911,7 +909,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -928,13 +926,13 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "YouTube Dislike Share/Info.plist";
+				INFOPLIST_FILE = "Zorro Share/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike.ios-share";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -952,10 +950,10 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "YouTube Dislike Extension/Info.plist";
+				INFOPLIST_FILE = "Zorro Extension/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -963,7 +961,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike.ios-extension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -981,13 +979,13 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "YouTube Dislike Share/Info.plist";
+				INFOPLIST_FILE = "Zorro Share/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Zorro";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 2026.11.1;
+				MARKETING_VERSION = 2026.12.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "page.malina.youtube-dislike.ios-share";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -1001,7 +999,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3CE0F78C276E21B5009A4CC6 /* Build configuration list for PBXProject "YouTube Dislike" */ = {
+		3CE0F78C276E21B5009A4CC6 /* Build configuration list for PBXProject "Zorro" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3CE0F7C7276E21B7009A4CC6 /* Debug */,
@@ -1010,7 +1008,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3CE0F7C9276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "YouTube Dislike Extension" */ = {
+		3CE0F7C9276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "Zorro Extension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3CE0F7CA276E21B7009A4CC6 /* Debug */,
@@ -1019,7 +1017,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3CE0F7CD276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "YouTube Dislike" */ = {
+		3CE0F7CD276E21B7009A4CC6 /* Build configuration list for PBXNativeTarget "Zorro" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3CE0F7CE276E21B7009A4CC6 /* Debug */,
@@ -1028,7 +1026,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		460289208CA6627D4E0CB7C5 /* Build configuration list for PBXNativeTarget "YouTube Dislike iOS" */ = {
+		460289208CA6627D4E0CB7C5 /* Build configuration list for PBXNativeTarget "Zorro iOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0A0F66C6B9262D8C8DA208ED /* Release */,
@@ -1037,7 +1035,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5F66F62AE4E84654A10483FE /* Build configuration list for PBXNativeTarget "YouTube Dislike Share" */ = {
+		5F66F62AE4E84654A10483FE /* Build configuration list for PBXNativeTarget "Zorro Share" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6A1FAFB65ED6C9DF1D158C7E /* Release */,
@@ -1046,7 +1044,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F531F2FC3D6AB1D948CAC263 /* Build configuration list for PBXNativeTarget "YouTube Dislike iOS Extension" */ = {
+		F531F2FC3D6AB1D948CAC263 /* Build configuration list for PBXNativeTarget "Zorro iOS Extension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2B7575F5EA889E040D93CCED /* Release */,
