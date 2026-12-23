@@ -76,6 +76,9 @@ To build from source, open `Zorro.xcodeproj` in Xcode. Shared schemes are
 `Zorro macOS` and `Zorro iOS`. Both extension targets package
 exactly the same files from `Zorro Extension/Resources`.
 
+When updating a Mac copy installed from a ZIP, delete the previous app from
+Applications first: its file name was different, so Finder will not replace it.
+
 On Mac, run the app and open Safari Extensions settings. Enable Zorro
 and allow access to the websites Safari lists. If the toolbar button is hidden, add Zorro
 using View → Customize Toolbar. Avoid registering several development builds
